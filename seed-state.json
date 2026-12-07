@@ -1,0 +1,122 @@
+{
+  "internships": [
+    {
+      "id": "intern-1",
+      "company": "Northstar Labs",
+      "role": "Frontend Developer Intern",
+      "skills": ["JavaScript", "React", "CSS"],
+      "location": "Remote",
+      "description": "Help build thoughtful product experiences with a small, supportive engineering team.",
+      "applyType": "in-app",
+      "externalUrl": ""
+    },
+    {
+      "id": "intern-2",
+      "company": "Brightside Analytics",
+      "role": "Junior Data Analyst Intern",
+      "skills": ["Data analysis", "Python", "Excel"],
+      "location": "Hybrid · Bengaluru",
+      "description": "Turn real-world datasets into clear insights that help teams make better decisions.",
+      "applyType": "in-app",
+      "externalUrl": ""
+    },
+    {
+      "id": "intern-3",
+      "company": "Goodfolk Studio",
+      "role": "Visual Design Intern",
+      "skills": ["Figma", "UI design", "Prototyping"],
+      "location": "Remote",
+      "description": "Collaborate on accessible interfaces and visual systems for early-stage products.",
+      "applyType": "external",
+      "externalUrl": "https://example.com/internships/design"
+    },
+    {
+      "id": "intern-4",
+      "company": "OpenField",
+      "role": "Growth Marketing Intern",
+      "skills": ["Content", "Analytics", "Communication"],
+      "location": "Mumbai",
+      "description": "Experiment with content and campaigns to help useful ideas find their audience.",
+      "applyType": "external",
+      "externalUrl": "https://example.com/internships/marketing"
+    }
+  ],
+  "questions": {
+    "quiz": [
+      {
+        "question": "Which kind of project sounds most exciting?",
+        "options": ["Build an interactive website", "Find patterns in data", "Plan a campaign that reaches people", "Create a visual identity"]
+      },
+      {
+        "question": "What do you enjoy most when solving a problem?",
+        "options": ["Making a tool work smoothly", "Finding the story in the numbers", "Understanding what people need", "Making a clear, beautiful experience"]
+      },
+      {
+        "question": "Pick a workshop you'd happily spend an afternoon in.",
+        "options": ["JavaScript and the web", "Data analysis with Python", "Content strategy and growth", "UI design and prototyping"]
+      }
+    ],
+    "tests": {
+      "Coding": [
+        {
+          "question": "Which HTML element is most appropriate for a page's main content?",
+          "options": ["<main>", "<span>", "<meta>", "<head>"],
+          "answer": 0
+        },
+        {
+          "question": "What does CSS primarily control?",
+          "options": ["Page presentation", "Database storage", "Server routing", "User passwords"],
+          "answer": 0
+        },
+        {
+          "question": "Which JavaScript method creates a new array from transformed items?",
+          "options": ["map()", "push()", "findIndex()", "sort()"],
+          "answer": 0
+        }
+      ],
+      "Aptitude": [
+        {
+          "question": "A team completes 12 tasks in 3 days. At the same pace, how many in 5 days?",
+          "options": ["20", "15", "18", "24"],
+          "answer": 0
+        },
+        {
+          "question": "What comes next: 3, 6, 12, 24, …?",
+          "options": ["48", "36", "30", "42"],
+          "answer": 0
+        },
+        {
+          "question": "All analysts use data. Lee is an analyst. What follows?",
+          "options": ["Lee uses data", "All data users are analysts", "Lee manages a team", "No conclusion can be made"],
+          "answer": 0
+        }
+      ],
+      "Domain": [
+        {
+          "question": "Which metric best measures the share of visitors who complete a desired action?",
+          "options": ["Conversion rate", "Bounce count", "Page size", "Server uptime"],
+          "answer": 0
+        },
+        {
+          "question": "What is a user persona?",
+          "options": ["A research-based representation of a user group", "A color palette", "A coding language", "A sales invoice"],
+          "answer": 0
+        },
+        {
+          "question": "Which practice helps make a design usable by more people?",
+          "options": ["Use readable contrast", "Use color alone for meaning", "Disable keyboard navigation", "Use tiny text"],
+          "answer": 0
+        }
+      ]
+    }
+  },
+  "testTimeLimits": {
+    "Coding": 3,
+    "Aptitude": 3,
+    "Domain": 3
+  },
+  "profiles": {},
+  "results": [],
+  "saved": [],
+  "applications": []
+}

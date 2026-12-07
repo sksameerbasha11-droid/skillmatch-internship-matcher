@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f5f7f4" />
+    <title>SkillMatch — Find work that fits you</title>
+    <link rel="stylesheet" href="./styles.css" />
+    <style>
+      .server-loading { align-items: center; display: flex; flex-direction: column; justify-content: center; min-height: 100vh; text-align: center; }
+      .server-loading h1 { color: #2c4a38; font: 700 24px "Segoe UI", sans-serif; margin: 16px 0 8px; }
+      .server-loading p { color: #75817b; font: 13px "Segoe UI", sans-serif; margin: 0 18px 20px; }
+      .topbar-signout { display: none; }
+      @media (max-width: 720px) {
+        .topbar-signout { color: #51765c; display: inline-flex; font-size: 19px; transform: rotate(45deg); }
+      }
+    </style>
+  </head>
+  <body>
+    <div id="app"></div>
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>
