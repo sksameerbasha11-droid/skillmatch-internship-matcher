@@ -28,6 +28,7 @@
     </dependency>
   </dependencies>
   <build>
+    <sourceDirectory>backend/src/main/java</sourceDirectory>
     <plugins>
       <plugin>
         <groupId>org.apache.maven.plugins</groupId>

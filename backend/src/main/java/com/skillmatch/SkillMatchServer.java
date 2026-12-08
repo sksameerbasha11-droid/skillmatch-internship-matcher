@@ -29,14 +29,15 @@ public final class SkillMatchServer {
     private static final ObjectMapper JSON = new ObjectMapper();
     private static final int MAX_REQUEST_BYTES = 5 * 1024 * 1024;
     private static final Path ROOT = Path.of("").toAbsolutePath().normalize();
-    private static final Path DATABASE = ROOT.resolve("data").resolve("skillmatch.db");
+    private static final Path FRONTEND = ROOT.resolve("frontend");
+    private static final Path DATABASE = ROOT.resolve("database").resolve("skillmatch.db");
     private static final String JDBC_URL = "jdbc:sqlite:" + DATABASE;
 
     private SkillMatchServer() {}
 
     public static void main(String[] args) throws IOException, SQLException {
-        if (!Files.isRegularFile(ROOT.resolve("index.html"))) {
-            throw new IllegalStateException("Start SkillMatch from the project root (index.html was not found).");
+        if (!Files.isRegularFile(FRONTEND.resolve("index.html"))) {
+            throw new IllegalStateException("Start SkillMatch from the project root (frontend/index.html was not found).");
         }
         Files.createDirectories(DATABASE.getParent());
         initializeDatabase();
@@ -445,7 +446,7 @@ public final class SkillMatchServer {
             needsSeed = !result.next();
         }
         if (needsSeed) {
-            JsonNode seed = JSON.readTree(Files.readAllBytes(ROOT.resolve("seed-state.json")));
+            JsonNode seed = JSON.readTree(Files.readAllBytes(ROOT.resolve("database").resolve("seed-state.json")));
             writeState(seed);
         }
     }
@@ -467,7 +468,7 @@ public final class SkillMatchServer {
             sendError(exchange, 404, "File not found.");
             return;
         }
-        Path requested = ROOT.resolve(fileName);
+        Path requested = FRONTEND.resolve(fileName);
         String name = requested.getFileName().toString().toLowerCase();
         String contentType = name.endsWith(".html") ? "text/html; charset=utf-8"
                 : name.endsWith(".js") ? "text/javascript; charset=utf-8"
